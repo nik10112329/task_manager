@@ -1,6 +1,7 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart';
+import 'package:task_manager/app/logging/logger.dart';
 import 'package:task_manager/app/auth/model/user_model.dart';
 import 'package:task_manager/features/home/models/task/task.dart';
 import 'package:task_manager/features/project/models/project/project.dart';
@@ -115,16 +116,16 @@ class FirebaseClient {
 
       return snapshot.docs.map(TMTaskFirestore.fromFirestore).toList();
     } catch (e) {
-      debugPrint('Error fetching tasks: $e');
-      return [];
+      logDebug('Error fetching tasks: $e');
+      rethrow;
     }
   }
 
   Future<List<TMTask>> fetchUserTasks(String userId) async {
     final snapshot = await firestore
         .collection('tasks')
-        .where('ownerId', isEqualTo: userId)
-        .orderBy('createdAt', descending: true)
+        .where('owner_id', isEqualTo: userId)
+        .orderBy('created_at', descending: true)
         .get();
 
     return snapshot.docs
