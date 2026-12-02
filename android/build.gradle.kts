@@ -2,6 +2,9 @@ allprojects {
     repositories {
         google()
         mavenCentral()
+        // VK/RuStore moved off artifactory-external.vkpartner.ru (retired 2026-09/10).
+        maven { url = uri("https://nexus-external.rustore.ru/repository/maven-rustore-exposed") }
+        maven { url = uri("https://nexus-external.vkteam.ru/repository/vkid-sdk-android/") }
     }
 }
 
