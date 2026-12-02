@@ -22,7 +22,7 @@
 		<string>????</string>
 		<key>GIDClientID</key>
 		<!-- Copied from GoogleService-Info.plist key CLIENT_ID -->
-		<string>901888959877-sl358m7clae34fc922emk5up7v7ep2l6.apps.googleusercontent.com</string>
+		<string>452164885368-rs3iedo0m67d4t130h859ifvj7vls7o6.apps.googleusercontent.com</string>
 		<key>CFBundleVersion</key>
 		<string>$(FLUTTER_BUILD_NUMBER)</string>
 		<key>LSRequiresIPhoneOS</key>
@@ -39,7 +39,7 @@
 				<string>Editor</string>
 				<key>CFBundleURLSchemes</key>
 				<array>
-					<string>com.googleusercontent.apps.901888959877-sl358m7clae34fc922emk5up7v7ep2l6</string>
+					<string>com.googleusercontent.apps.452164885368-rs3iedo0m67d4t130h859ifvj7vls7o6</string>
 					<string>com.example.taskmanager</string>
 				</array>
 			</dict>

@@ -1,0 +1,12 @@
+{
+  "name": "task-manager-firestore-seed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Seeds the Task Manager Firestore database with documents matching the Flutter models.",
+  "scripts": {
+    "seed": "node seed_firestore.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.8.0"
+  }
+}

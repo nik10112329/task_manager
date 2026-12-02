@@ -3,25 +3,25 @@
     "platforms": {
       "android": {
         "default": {
-          "projectId": "task-manager-98539",
-          "appId": "1:901888959877:android:39611ba0f9863497fad0ec",
+          "projectId": "taskmanager-b1ac6",
+          "appId": "1:452164885368:android:ef7a7e6d02e375789f068d",
           "fileOutput": "android/app/google-services.json"
         }
       },
       "ios": {
         "default": {
-          "projectId": "task-manager-98539",
-          "appId": "1:901888959877:ios:fe249ff6dff79ab1fad0ec",
+          "projectId": "taskmanager-b1ac6",
+          "appId": "1:452164885368:ios:4462814cc048dee99f068d",
           "uploadDebugSymbols": false,
           "fileOutput": "ios/Runner/GoogleService-Info.plist"
         }
       },
       "dart": {
         "lib/firebase_options.dart": {
-          "projectId": "task-manager-98539",
+          "projectId": "taskmanager-b1ac6",
           "configurations": {
-            "android": "1:901888959877:android:39611ba0f9863497fad0ec",
-            "ios": "1:901888959877:ios:fe249ff6dff79ab1fad0ec"
+            "android": "1:452164885368:android:ef7a7e6d02e375789f068d",
+            "ios": "1:452164885368:ios:4462814cc048dee99f068d"
           }
         }
       }

@@ -50,19 +50,19 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyAa8tmppAuMtz887oB_esIFyV-u4yCJTWw',
-    appId: '1:901888959877:android:39611ba0f9863497fad0ec',
-    messagingSenderId: '901888959877',
-    projectId: 'task-manager-98539',
-    storageBucket: 'task-manager-98539.firebasestorage.app',
+    apiKey: 'AIzaSyAFqzxThFitrytzwqcdxkJbwhYpkaJzj10',
+    appId: '1:452164885368:android:ef7a7e6d02e375789f068d',
+    messagingSenderId: '452164885368',
+    projectId: 'taskmanager-b1ac6',
+    storageBucket: 'taskmanager-b1ac6.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCQs5Fyzz0HLlfxpLctWFHD7Q2fw3lB4BM',
-    appId: '1:901888959877:ios:fe249ff6dff79ab1fad0ec',
-    messagingSenderId: '901888959877',
-    projectId: 'task-manager-98539',
-    storageBucket: 'task-manager-98539.firebasestorage.app',
+    apiKey: 'AIzaSyBJdXaq8QRU3Idiq-vLL2C0EynRK54R-RA',
+    appId: '1:452164885368:ios:4462814cc048dee99f068d',
+    messagingSenderId: '452164885368',
+    projectId: 'taskmanager-b1ac6',
+    storageBucket: 'taskmanager-b1ac6.firebasestorage.app',
     iosBundleId: 'com.example.taskManager',
   );
 }

@@ -20,7 +20,7 @@ class GoogleAuthService {
     await GoogleSignInPlatform.instance.init(
       const InitParameters(
         serverClientId:
-            '901888959877-gqg79fh331rn2et8km897vtfmf44vtm1.'
+            '452164885368-ad60n7fq3qj0b7sb0edg338vu2ctstg6.'
             'apps.googleusercontent.com',
       ),
     );
